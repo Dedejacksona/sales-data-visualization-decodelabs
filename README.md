@@ -17,10 +17,9 @@ This project builds on the cleaned sales dataset and prior EDA findings to creat
 - [ ] Revenue or order count by payment method
 - [ ] Revenue by referral source
 - [ ] Order status breakdown
-- [ ] *(Add/replace with whatever you actually build)*
 
 ## Tools Used
-TBD — e.g. Excel Charts / Python (Matplotlib, Seaborn) / Power BI
+TBD —
 
 ## Related Projects
 - [Sales Data Cleaning](https://github.com/dedejacksona/sales-data-cleaning-decodelabs) — Excel cleaning process for the same underlying dataset
